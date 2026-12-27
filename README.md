@@ -5,6 +5,6 @@
 
 ### Small, fast and accessible software for small businesses.
 
-Menus, galleries, opening hours, video and more: free plugins for WordPress, a theme, widgets and apps that fit together. Made in Manchester.
+Menus, galleries, opening hours, video and more: free plugins for WordPress, a theme, widgets and apps that fit together.
 
 [taselo.com](https://taselo.com) · [Our plugins on WordPress.org](https://profiles.wordpress.org/taselo/)
